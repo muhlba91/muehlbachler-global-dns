@@ -1,0 +1,4 @@
+[global]
+# relative links are not checked
+disable = ["MD013", "MD057"]
+exclude = ["LICENSE.md"]
