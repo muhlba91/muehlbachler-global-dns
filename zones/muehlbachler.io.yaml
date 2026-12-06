@@ -24,9 +24,15 @@ _adsp._domainkey:
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; rua=mailto:re+ohhxoibdm2f@dmarc.postmarkapp.com\; ruf=mailto:postmaster@muehlbachler.io\; fo=0\; adkim=r\; aspf=r\; rf=afrf\; ri=86400
-soverin._domainkey:
-  type: TXT
-  value: v=DKIM1\; k=rsa\; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1ylAgJBKeG4b3gJCBdYywk3sseI42W5oV2Q8lqleFYd2BI1p4urFmSzkCkXLCX1M1dbzzipmH3ihNhjXOzeIia+RNrOK78sETTpL6EZKcLaM752FsSjN/ar5PAcm7Q7MDmtuJ4J5aCdwHyuBi2WLigHzf+bCmRCN6r83/xIn/OkLtsbeNFazCZlDjNDqRUEbCVec6iVy0sXKQ8v4kfVGgIBEribdVw4jZ4Kd3ImYKwcsfDuAobuF4I65S9t4AjIJd4OKzE5IooZFaHtuxvCifWy3Nf51LZGtABjWaOXKzsDzTbY/1F7ueK6pD4dYWiOFYGfWCJxKMCjLe+vy7W/kcwIDAQAB
+soverin1._domainkey:
+  type: CNAME
+  value: soverin1._domainkey.soverin.net.
+soverin2._domainkey:
+  type: CNAME
+  value: soverin2._domainkey.soverin.net.
+soverin3._domainkey:
+  type: CNAME
+  value: soverin3._domainkey.soverin.net.
 dkim._domainkey:
   type: TXT
   value: v=DKIM1\; k=rsa\; t=s\; s=email\; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAucuN39+diqLNVGi9ExdwL5TjqlG6kT9WUX9DiQyPyqCeZGt3EL+xPC9cDNMTjfZfMU3rZd7z3fQTl9kSSK4yPHj3HYU3e7zx7+2yQRhepVsdmKk3Lb9Hfo4p50VghlUQg1trwegCfe6BEWjghnRly9drWNuk4tOsZGRZ74Eu499I+ucdeELkGaGHHFHwC4kcAEWjGdOqt+HoNeu/PbbnZgyEiVMLxSXjlDr3G2QkFoMP9t//YLvQQHi2K7mySbkKtouchIxoI0Sih/GP1IARvuu6VIGx97ofk2+PaO8WVD2KlrTG4Q6kZUCu4tBWjLGhtzmjJGsvt26VWCvcdHkVxwIDAQAB
