@@ -7,7 +7,7 @@ lockfile_platforms = ["macos-arm64", "linux-x64", "linux-arm64"]
 [tools]
 actionlint = "1.7.12"
 fnox = { version = "v1.51.0", workflow = "release.yml" }
-rumdl = "v0.4.0"
+rumdl = "v0.4.1"
 python = "3.15.2"
 vault = "2.2.2"
 
