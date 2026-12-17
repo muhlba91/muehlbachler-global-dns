@@ -22,7 +22,7 @@ _dmarc.relay:
   value: v=DMARC1\; p=reject\; sp=reject\; rua=mailto:re+bihvdj6oxhv@dmarc.postmarkapp.com\; ruf=mailto:postmaster@muehlbachler.io\; fo=0\; adkim=r\; aspf=r\; rf=afrf\; ri=86400
 relay._domainkey.relay:
   type: TXT
-  value: v=DKIM1\; k=rsa\; t=s\; s=email\; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqq46OXJDOZvyrwk1Mtx6rbY/gl3ME55rVJweIpjseRjIKaFz4CokbPTXjAThJaT7rfr9tZJcYG37dK9g8uG8WGb9utqGaOub6P5jMTGXzMqwCusBjZ/Ndki4WXH57WCHP0C4sqCSDnVCFpZQi9ohIvDsP4RLDto25pEvXu7P8xoQJRj2H1FzZ9SbSq44tYFWCG4TGlf5FxIEgrWzeR06JLy4czNU5RbS6Vp5dsulcojqJatDKkXcbjJwUJk/WWrDiysdj8VwAQrnS0yKloDLts8bVGI0gg2Qusf75BMQcNaPJFI9+EGGxzcfqQfyejNbeSs2tu1PFwJAY4cxTFH2yQIDAQAB
+  value: v=DKIM1\; k=rsa\; t=s\; s=email\; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmsDUoUo4vc5OIHfVmDW4s7qu28tT+b35GztmnlHiq3+9ZdSqEr7UMGCFdmWEF6UFQFkEtFFH7os8jTbI8Jvr6L8ziFIDcnKMrVVKq1pWH1VzIN7qdF30oHFojOsxyrhUX7VsKQIQwEJMRi0Q5mo64DMZJP6w4e9vQFddE9atp0PE9Q0rchUwXcHZ0X0+cpzCql+hTN/IL4KrtIjxDiUpWZfrOZKdxHERJ8dZxSplwUkzq8hqXtXos0e1PTxAk5E5Q7Vftvj1wI1PHR4CjMaIdu5IF1leNq3CKGv/VEIcloEKqUK82wV0oRRQ8ifaJvM3FOAkfyy96qt4G//miDWTJQIDAQAB
 duo-1720610426212-728d4867._domainkey.relay:
   type: TXT
   value: v=DKIM1\; k=rsa\; s=email\; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDKHDoX0JuFqGVBtGvi3ahz8t2iMCHrCHRbUsXWPIjOloP34DilygVl9gFAouqQbe3zWfmJZP2LUfX8lkAlQ2mZOb9dDi4+FwaYV1I4bxYBhYSMFVvGd9CSc0ExIETTinh0Pw5vcudvjsqVMrr7QpTa7F5DdRafsgk8e5jdlkJrIQIDAQAB
