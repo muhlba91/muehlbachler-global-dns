@@ -47,13 +47,20 @@ duo-1720464149007-41c17b02._domainkey:
   type: TXT
   value: v=DKIM1\; k=rsa\; s=email\; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCsaOCv1oPxbjJV4dZ1Lb3nJouhGASWcRY82VjaGaejipMu+tP6F46DElGGy6kzGKHql0H76u5SqqlSc4wwMk90N1hoffTYlMZdsSkbQ0XcQnxYohQnTjBqMEzzHvtvHGq0WXOxOpd1UvwthVuVXPhU4MNaobdergbydkoLrxf78wIDAQAB
 email:
-  type: NS
-  ttl: 3600
-  values:
-    - ns-cloud-a1.googledomains.com.
-    - ns-cloud-a2.googledomains.com.
-    - ns-cloud-a3.googledomains.com.
-    - ns-cloud-a4.googledomains.com.
+  - ttl: 3600
+    type: DS
+    value:
+      algorithm: 13
+      digest: D786683103BD1CEB5FE52E308E0805AC6DFB95A270D08E33797D33CC82AB3C04
+      digest_type: 2
+      key_tag: 28417
+  - ttl: 3600
+    type: NS
+    values:
+      - ns-cloud-a1.googledomains.com.
+      - ns-cloud-a2.googledomains.com.
+      - ns-cloud-a3.googledomains.com.
+      - ns-cloud-a4.googledomains.com.
 internal:
   type: NS
   ttl: 3600
