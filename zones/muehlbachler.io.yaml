@@ -13,7 +13,6 @@
         preference: 10
   - type: TXT
     values:
-      - OSSRH-92228
       - Soverin=yzUy1tHzz74tD69h
       - google-site-verification=XOfzgQK-Q9KQFknlfgzkjx0B0sfdMUbnE4nxIuvdt44
       - google-site-verification=OjzBhgAlyxCNrSlxyUpmj88ix5gf3FR3-30fepO-ca8
@@ -29,9 +28,6 @@
       - flags: 0
         tag: iodef
         value: mailto:postmaster@muehlbachler.io
-_adsp._domainkey:
-  type: TXT
-  value: dkim=all
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; rua=mailto:re+ohhxoibdm2f@dmarc.postmarkapp.com\; ruf=mailto:postmaster@muehlbachler.io\; fo=0\; adkim=r\; aspf=r\; rf=afrf\; ri=86400
@@ -58,11 +54,6 @@ email:
     - ns-cloud-a2.googledomains.com.
     - ns-cloud-a3.googledomains.com.
     - ns-cloud-a4.googledomains.com.
-blog:
-  type: A
-  values:
-    - 162.159.152.4
-    - 162.159.153.4
 openpgpkey:
   type: CNAME
   value: wkd.keys.openpgp.org.

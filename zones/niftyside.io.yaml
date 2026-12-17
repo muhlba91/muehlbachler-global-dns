@@ -26,9 +26,6 @@
       - flags: 0
         tag: iodef
         value: mailto:postmaster@muehlbachler.io
-_adsp._domainkey:
-  type: TXT
-  value: dkim=all
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; rua=mailto:re+hone5vklblk@dmarc.postmarkapp.com\; ruf=mailto:postmaster@niftyside.io\; fo=0\; adkim=r\; aspf=r\; rf=afrf\; ri=86400
