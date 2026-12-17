@@ -77,7 +77,7 @@ _mta-sts:
   value: v=STSv1\;id=20261217081551\;
 _smtp._tls:
   type: TXT
-  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+  value: v=TLSRPTv1\; rua=mailto:6b937522cfd4dcbf@tlsrpt.postboxservices.com
 _autodiscover._tcp:
   type: SRV
   value:

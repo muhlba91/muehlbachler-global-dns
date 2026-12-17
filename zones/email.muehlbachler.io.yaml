@@ -52,7 +52,7 @@ _mta-sts.relay:
   value: v=STSv1\;id=20261217081617\;
 _smtp._tls.relay:
   type: TXT
-  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+  value: v=TLSRPTv1\; rua=mailto:a2192f3ffc8620c1@tlsrpt.postboxservices.com
 _autodiscover._tcp.relay:
   type: SRV
   value:
@@ -103,7 +103,7 @@ _mta-sts.d1n:
   value: v=STSv1\;id=20261217081505\;
 _smtp._tls.d1n:
   type: TXT
-  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+  value: v=TLSRPTv1\; rua=mailto:9d94378b2abdbd1d@tlsrpt.postboxservices.com
 _autodiscover._tcp.d1n:
   type: SRV
   value:
@@ -154,7 +154,7 @@ _mta-sts.k3e:
   value: v=STSv1\;id=20261217081516\;
 _smtp._tls.k3e:
   type: TXT
-  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+  value: v=TLSRPTv1\; rua=mailto:1fc6341b9bb9b7b0@tlsrpt.postboxservices.com
 _autodiscover._tcp.k3e:
   type: SRV
   value:
