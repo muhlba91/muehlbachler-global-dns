@@ -48,6 +48,19 @@ autoconfig.relay:
 mta-sts.relay:
   type: CNAME
   value: mail.muehlbachler.io.
+_mta-sts.relay:
+  type: TXT
+  value: v=STSv1\;id=20261217081617\;
+_smtp._tls.relay:
+  type: TXT
+  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+_autodiscover._tcp.relay:
+  type: SRV
+  value:
+    priority: 0
+    weight: 0
+    port: 443
+    target: mail.muehlbachler.io.
 # SimpleLogin: d1n
 d1n:
   - type: MX
@@ -89,6 +102,19 @@ autoconfig.d1n:
 mta-sts.d1n:
   type: CNAME
   value: mail.muehlbachler.io.
+_mta-sts.d1n:
+  type: TXT
+  value: v=STSv1\;id=20261217081505\;
+_smtp._tls.d1n:
+  type: TXT
+  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+_autodiscover._tcp.d1n:
+  type: SRV
+  value:
+    priority: 0
+    weight: 0
+    port: 443
+    target: mail.muehlbachler.io.
 # SimpleLogin: k3e
 k3e:
   - type: MX
@@ -130,3 +156,16 @@ autoconfig.k3e:
 mta-sts.k3e:
   type: CNAME
   value: mail.muehlbachler.io.
+_mta-sts.k3e:
+  type: TXT
+  value: v=STSv1\;id=20261217081516\;
+_smtp._tls.k3e:
+  type: TXT
+  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+_autodiscover._tcp.k3e:
+  type: SRV
+  value:
+    priority: 0
+    weight: 0
+    port: 443
+    target: mail.muehlbachler.io.

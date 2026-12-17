@@ -55,3 +55,16 @@ blog:
 openpgpkey:
   type: CNAME
   value: wkd.keys.openpgp.org.
+_mta-sts:
+  type: TXT
+  value: v=STSv1\;id=20261217081551\;
+_smtp._tls:
+  type: TXT
+  value: v=TLSRPTv1\; rua=mailto:postmaster@muehlbachler.io
+_autodiscover._tcp:
+  type: SRV
+  value:
+    priority: 0
+    weight: 0
+    port: 443
+    target: mail.muehlbachler.io.
