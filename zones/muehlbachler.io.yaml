@@ -18,6 +18,17 @@
       - google-site-verification=XOfzgQK-Q9KQFknlfgzkjx0B0sfdMUbnE4nxIuvdt44
       - google-site-verification=OjzBhgAlyxCNrSlxyUpmj88ix5gf3FR3-30fepO-ca8
       - v=spf1 mx include:soverin.net include:outbound.mailhop.org -all
+  - type: CAA
+    values:
+      - flags: 0
+        tag: issue
+        value: letsencrypt.org
+      - flags: 0
+        tag: issue
+        value: sectigo.com
+      - flags: 0
+        tag: iodef
+        value: mailto:postmaster@muehlbachler.io
 _adsp._domainkey:
   type: TXT
   value: dkim=all
