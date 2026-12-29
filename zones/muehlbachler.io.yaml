@@ -74,7 +74,7 @@ openpgpkey:
   value: wkd.keys.openpgp.org.
 _mta-sts:
   type: TXT
-  value: v=STSv1\;id=20261217081551\;
+  value: v=STSv1\;id=20261229105201\;
 _smtp._tls:
   type: TXT
   value: v=TLSRPTv1\; rua=mailto:6b937522cfd4dcbf@tlsrpt.postboxservices.com

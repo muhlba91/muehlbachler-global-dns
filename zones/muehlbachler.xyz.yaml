@@ -47,7 +47,7 @@ mta-sts:
   value: mail.muehlbachler.io.
 _mta-sts:
   type: TXT
-  value: v=STSv1\;id=20261217081606\;
+  value: v=STSv1\;id=20261229105216\;
 _smtp._tls:
   type: TXT
   value: v=TLSRPTv1\; rua=mailto:1530d9bbd7d1a007@tlsrpt.postboxservices.com
